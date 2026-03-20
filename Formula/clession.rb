@@ -1,8 +1,8 @@
 class Clession < Formula
   desc "Claude Session Manager with tmux — isolated Claude Code sessions off any branch"
   homepage "https://github.com/shyamshankar/clession"
-  url "https://github.com/shyamshankar/clession/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "2e356bee2ea1579a99447c2c0778a0679d6847db4b73aefd6552620433237e4d"
+  url "https://github.com/shyamshankar/clession/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "4ea49ec6d2f54a8263d9d3079253564b885fa45ca5a07ae6bd8194c6b420e830"
   license "MIT"
 
   depends_on "git"
